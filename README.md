@@ -1,7 +1,6 @@
 # 💫 About Me:
 I am a software developer<br> specializing in web application <br>development using Python and Django.<br>Website design and development.
-My profile website: https://reda-taha-666.github.io
-
+My profile website: https://redataha66.pythonanywhere.com/
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?viewas=100000686899395&id=100040839361980) 
